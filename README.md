@@ -547,7 +547,13 @@ Score comparison uses `rtol=2e-4`, `atol=2e-5` (hybrid `atol=2e-4`) to allow sma
 - Bezdek, J. C. (1981). *Pattern Recognition with Fuzzy Objective Function Algorithms*. Plenum Press.
 - Rousseeuw, P. J. (1987). *Silhouettes: A graphical aid to the interpretation and validation of cluster analysis*. Journal of Computational and Applied Mathematics, 20, 53–65.
 
-**Project evidence:** notebook and the saved configuration, experiment and verification files linked throughout this README. No repository license or author roster is specified in the supplied archive; add the correct attribution and license before publication rather than assuming redistribution permissions.
+**Project evidence:** notebook and the saved configuration, experiment and verification files linked throughout this README.
+
+## License
+
+The original project code and its documentation are licensed under the [MIT License](LICENSE). This includes the Streamlit app, Python modules, verification scripts and original notebook code.
+
+The NASA C-MAPSS data in [`CMAPSSData/`](CMAPSSData/) are not covered by this license; see the [dataset description and citation](CMAPSSData/readme.txt). Third-party libraries retain their own licenses.
 
 ---
 
