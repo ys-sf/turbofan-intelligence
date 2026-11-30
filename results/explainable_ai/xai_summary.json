@@ -1,0 +1,93 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "explanation_dataset": "validation",
+    "model": "LSTM V1 Autoencoder",
+    "anomaly_detection_strategy": "Latent Mahalanobis",
+    "sequence_length": 50,
+    "number_of_features": 19,
+    "feature_cols": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21"
+    ],
+    "anomaly_threshold": 4.2682610913413965,
+    "validation_sequences": 3090,
+    "pfi_evaluation_sequences": 1724,
+    "implemented_methods": [
+        "Sensor Reconstruction Error Analysis",
+        "Temporal Reconstruction Error Analysis",
+        "Grouped Temporal Permutation Importance"
+    ],
+    "shap_implemented": false,
+    "permutation_importance": {
+        "n_repeats": 5,
+        "random_state": 42,
+        "baseline_roc_auc": 0.9936594202898551,
+        "baseline_average_precision": 0.9889052899186798,
+        "computation_time_seconds": 15.396810054779053
+    },
+    "top_5_important_sensors": [
+        {
+            "sensor": "s20",
+            "mean_auc_importance": 0.02661231884057975,
+            "std_auc_importance": 0.0021626760681704915
+        },
+        {
+            "sensor": "s14",
+            "mean_auc_importance": 0.01967478962131839,
+            "std_auc_importance": 0.001649467740508067
+        },
+        {
+            "sensor": "s9",
+            "mean_auc_importance": 0.017123363721365137,
+            "std_auc_importance": 0.002526707346579387
+        },
+        {
+            "sensor": "s7",
+            "mean_auc_importance": 0.010115708274894764,
+            "std_auc_importance": 0.0014112956159151185
+        },
+        {
+            "sensor": "s12",
+            "mean_auc_importance": 0.008590755025713026,
+            "std_auc_importance": 0.0010136748821405635
+        }
+    ],
+    "negative_importance_sensors": [
+        "s15",
+        "s11",
+        "s3",
+        "s6"
+    ],
+    "representative_cases": {
+        "Healthy - True Negative": 368,
+        "Critical - True Positive": 1070,
+        "Healthy - False Positive": 159,
+        "Critical - False Negative": 2283
+    },
+    "models_frozen": true,
+    "threshold_modified": false,
+    "limitations": [
+        "Reconstruction errors do not directly explain the Mahalanobis anomaly score.",
+        "Permutation can disrupt physical sensor dependencies.",
+        "Overlapping temporal windows are not independent.",
+        "Feature importance does not establish physical causality.",
+        "Local SHAP explainability remains future work."
+    ]
+}

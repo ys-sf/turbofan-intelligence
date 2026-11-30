@@ -1,0 +1,4 @@
+Representation,Algorithm,Cluster,Assigned State,Training Median RUL,Validation Sequences,Validation Mean RUL,Validation Median RUL,Healthy (%),Transition (%),Critical (%)
+Raw,K-Means,0,Healthy,112.5,1079,120.59036144578313,116.0,62.83595922150139,37.16404077849861,0.0
+Raw,K-Means,1,Transition,82.0,1297,83.92444101773323,78.0,32.84502698535081,60.06168080185043,7.093292212798766
+Raw,K-Means,2,Critical,18.0,714,21.627450980392158,18.0,0.0,26.05042016806723,73.94957983193278

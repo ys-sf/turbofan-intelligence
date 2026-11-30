@@ -1,0 +1,104 @@
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: sklearn: trained with 1.6.1, running 1.8.0. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: numpy: trained with 2.0.2, running 2.3.5. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: torch: trained with 2.8.0, running 2.10.0+cpu. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: pandas: trained with 2.3.3, running 2.2.3. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator MinMaxScaler from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator PCA from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator ExtraTreeRegressor from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator IsolationForest from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LedoitWolf from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator KMeans from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: sklearn: trained with 1.6.1, running 1.8.0. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: numpy: trained with 2.0.2, running 2.3.5. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: torch: trained with 2.8.0, running 2.10.0+cpu. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/mnt/data/phase11_complete/src/model_loader.py:71: RuntimeWarning: pandas: trained with 2.3.3, running 2.2.3. Use the original environment for verified compatibility.
+  warnings.warn(f"{key}: trained with {versions[key]}, running {installed}. "
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator MinMaxScaler from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator PCA from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator ExtraTreeRegressor from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator IsolationForest from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LedoitWolf from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator KMeans from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+All saved bundles loaded.
+lstm_v1: 29,316 parameters | LOADED
+dense_ae: 253,182 parameters | LOADED
+lstm_v2: 43,611 parameters | LOADED
+vae: 253,446 parameters | LOADED
+Anomaly thresholds: 16
+Health clustering mappings: 11
+Input: (50, 19)
+Healthy - True Negative: score=2.261357 | reference=2.261384 | PASSED
+Critical - True Positive: score=7.108909 | reference=7.108952 | PASSED
+Healthy - False Positive: score=5.309627 | reference=5.309643 | PASSED
+Critical - False Negative: score=3.766914 | reference=3.766908 | PASSED
+PHASE 11.1 MODEL LOADING CHECKS PASSED
+PCA Reconstruction: 8255 scores and alerts PASS (numerical tolerance)
+Isolation Forest: 8255 scores and alerts PASS (numerical tolerance)
+Mean Reconstruction: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V1 - MSE: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V1 - Latent: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V1 - Hybrid: 8255 scores and alerts PASS (numerical tolerance)
+Dense AE - MSE: 8255 scores and alerts PASS (numerical tolerance)
+Dense AE - Latent: 8255 scores and alerts PASS (numerical tolerance)
+Dense AE - Hybrid: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V2 - MSE: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V2 - Latent: 8255 scores and alerts PASS (numerical tolerance)
+LSTM V2 - Hybrid: 8255 scores and alerts PASS (numerical tolerance)
+VAE - MSE: 8255 scores and alerts PASS (numerical tolerance)
+VAE - Latent: 8255 scores and alerts PASS (numerical tolerance)
+VAE - Hybrid: 8255 scores and alerts PASS (numerical tolerance)
+VAE - KL: 8255 scores and alerts PASS (numerical tolerance)
+VAE - Fuzzy C-Means - Health State: 8255 assignments PASS
+VAE - K-Means - Health State: 8255 assignments PASS
+Dense AE - K-Means - Health State: 8255 assignments PASS
+Dense AE - Fuzzy C-Means - Health State: 8255 assignments PASS
+LSTM V1 - Fuzzy C-Means - Health State: 8255 assignments PASS
+LSTM V1 - K-Means - Health State: 8255 assignments PASS
+LSTM V2 - Fuzzy C-Means - Health State: 8255 assignments PASS
+LSTM V2 - K-Means - Health State: 8255 assignments PASS
+Raw - K-Means - Health State: 8255 assignments PASS
+PCA - K-Means - Health State: 8255 assignments PASS
+Raw - Fuzzy C-Means - Health State: 8255 assignments PASS
+XAI reconstruction: PASS
+Upload validation, short engines and gaps: PASS
+ALL BACKEND REGRESSION CHECKS PASSED
+
+Python syntax compilation: PASS
+Streamlit UI runtime: NOT TESTED (Streamlit unavailable; installation attempt failed). Run python test_dashboard.py locally.

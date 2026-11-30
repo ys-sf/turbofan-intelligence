@@ -1,0 +1,104 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "random_state": 42,
+    "sequence_length": 50,
+    "feature_cols": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21"
+    ],
+    "number_of_features": 19,
+    "representations": [
+        "Raw",
+        "PCA",
+        "Dense AE",
+        "LSTM V1",
+        "LSTM V2",
+        "VAE"
+    ],
+    "representation_dimensions": {
+        "Raw": 650,
+        "PCA": 8,
+        "Dense AE": 8,
+        "LSTM V1": 8,
+        "LSTM V2": 8,
+        "VAE": 1
+    },
+    "kmeans": {
+        "fixed_k": 3,
+        "tested_k": [
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "n_init": 10,
+        "max_iter": 300,
+        "optimal_k": {
+            "Raw": 2,
+            "PCA": 2,
+            "Dense AE": 2,
+            "LSTM V1": 2,
+            "LSTM V2": 5,
+            "VAE": 2
+        }
+    },
+    "fuzzy_cmeans": {
+        "n_clusters": 3,
+        "m": 2.0,
+        "max_iter": 150,
+        "n_init": 3,
+        "tolerance": 1e-05
+    },
+    "health_state_thresholds": {
+        "healthy_rul_min": 100,
+        "critical_rul_max": 30
+    },
+    "best_health_model": {
+        "representation": "Raw",
+        "algorithm": "K-Means",
+        "macro_f1": 0.6659407280624642,
+        "accuracy": 0.6423948220064725,
+        "critical_recall": 0.8516129032258064
+    },
+    "best_autoencoder_clustering": {
+        "representation": "VAE",
+        "algorithm": "Fuzzy C-Means",
+        "macro_f1": 0.626012355631337,
+        "silhouette": 0.5822886824064977
+    },
+    "best_geometric_model": {
+        "representation": "VAE",
+        "algorithm": "Fuzzy C-Means",
+        "silhouette": 0.5822886824064977
+    },
+    "degenerate_experiments": [
+        [
+            "PCA",
+            "Fuzzy C-Means"
+        ]
+    ],
+    "library_versions": {
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "sklearn": "1.6.1"
+    },
+    "evaluation_dataset": "validation"
+}

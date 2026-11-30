@@ -1,0 +1,93 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "sequence_length": 50,
+    "number_of_features": 19,
+    "feature_cols": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21"
+    ],
+    "training_engines": 80,
+    "validation_engines": 20,
+    "total_test_engines": 100,
+    "covered_test_engines": 93,
+    "excluded_test_engines": [
+        1,
+        2,
+        14,
+        22,
+        25,
+        39,
+        85
+    ],
+    "test_engine_coverage": 0.93,
+    "training_sequences": 12641,
+    "validation_sequences": 3090,
+    "test_sequences": 8255,
+    "healthy_test_sequences": 5150,
+    "transition_test_sequences": 2773,
+    "critical_test_sequences": 332,
+    "anomaly_configurations": 16,
+    "clustering_configurations": 11,
+    "threshold_percentile": 95,
+    "frozen_anomaly_thresholds": {
+        "PCA Reconstruction": 0.009947875514626503,
+        "Isolation Forest": 0.4767921620710748,
+        "Mean Reconstruction": 0.017163056880235672,
+        "LSTM V1 - MSE": 0.010598761960864067,
+        "LSTM V1 - Latent": 4.2682610913413965,
+        "LSTM V1 - Hybrid": 2.6664842422210326,
+        "Dense AE - MSE": 0.010655405931174755,
+        "Dense AE - Latent": 3.4093975743618508,
+        "Dense AE - Hybrid": 2.465394888380857,
+        "LSTM V2 - MSE": 0.010472490452229977,
+        "LSTM V2 - Latent": 4.131850662455086,
+        "LSTM V2 - Hybrid": 2.4710723357559896,
+        "VAE - MSE": 0.011315330862998962,
+        "VAE - Latent": 1.5739014933457733,
+        "VAE - Hybrid": 1.8453499730801666,
+        "VAE - KL": 1.3802285194396973
+    },
+    "validation_selected_models": {
+        "best_anomaly_model": "Isolation Forest",
+        "best_autoencoder_anomaly_model": "LSTM V1 - Latent",
+        "best_health_clustering": [
+            "Raw",
+            "K-Means"
+        ],
+        "best_autoencoder_clustering": [
+            "VAE",
+            "Fuzzy C-Means"
+        ],
+        "best_geometric_clustering": [
+            "VAE",
+            "Fuzzy C-Means"
+        ]
+    },
+    "audit": {
+        "total_checks": 36,
+        "passed_checks": 36,
+        "failed_checks": 0,
+        "manual_feature_selection_review_required": true
+    },
+    "test_inference_time_seconds": 3.3236000537872314,
+    "models_frozen": true,
+    "test_used_for_model_selection": false,
+    "test_used_for_threshold_calibration": false
+}

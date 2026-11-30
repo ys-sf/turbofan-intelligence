@@ -1,0 +1,10 @@
+{
+    "roc_auc": 0.7362757129499766,
+    "average_precision": 0.5705230322607276,
+    "precision": 0.5201238390092879,
+    "recall": 0.2709677419354839,
+    "f1_score": 0.3563096500530223,
+    "false_positive_rate": 0.1403985507246377,
+    "evaluation_dataset": "validation",
+    "threshold_strategy": "controlled_fpr"
+}

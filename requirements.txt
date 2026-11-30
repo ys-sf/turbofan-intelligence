@@ -1,0 +1,10 @@
+# Original training versions; Python 3.9 environment recommended.
+streamlit>=1.32,<2
+pandas==2.3.3
+numpy==2.0.2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scikit-learn==1.6.1
+torch==2.8.0
+joblib>=1.3,<2
+scipy>=1.10,<2
