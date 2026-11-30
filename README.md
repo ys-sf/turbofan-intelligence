@@ -353,14 +353,16 @@ All eight XAI artifacts are in [`results/explainable_ai/`](results/explainable_a
 
 The current [application](app.py), **Turbofan Intelligence**, replaces the original dashboard's on-the-fly PCA fitting with deployment of the exact trained artifacts. It offers six pages with a dark visual theme:
 
-| Page | Functionality |
-| --- | --- |
-| Overview | Fleet coverage, last-window alerts, predicted health-state counts and CSV export |
-| Anomaly Detection | Select any of 16 frozen scores, engine and window; view history, score, threshold and alert |
-| Clustering | Select any of 11 three-state configurations, visualize representations, cluster assignments and FCM memberships |
-| Explainable AI | Saved global PFI and validation case heatmaps; live LSTM V1 reconstruction diagnostics for selected window |
-| Model Performance | Saved validation/test comparisons, metric selectors, confusion matrices and evaluation export |
-| Data Explorer | Uploaded or built-in data quality, summary statistics and sensor trends |
+![Fleet overview showing 93 of 100 test engines covered, 33 latest-window alerts and 8,255 analyzed windows](docs/screenshots/fleet-overview.png)
+
+| Page | Functionality | Screenshot |
+| --- | --- | --- |
+| Overview | Fleet coverage, last-window alerts, predicted health-state counts and CSV export | [Fleet overview](docs/screenshots/fleet-overview.png) |
+| Anomaly Detection | Select any of 16 frozen scores, engine and window; view history, score, threshold and alert | [Engine score and threshold](docs/screenshots/anomaly-detection.png) |
+| Clustering | Select any of 11 three-state configurations, visualize representations, cluster assignments and FCM memberships | [Health-state clusters](docs/screenshots/health-state-clustering.png) |
+| Explainable AI | Saved global PFI and validation case heatmaps; live LSTM V1 reconstruction diagnostics for selected window | [Sensor importance](docs/screenshots/sensor-importance.png) · [Live diagnostics](docs/screenshots/live-reconstruction.png) · [Sensor reconstruction](docs/screenshots/sensor-reconstruction.png) |
+| Model Performance | Saved validation/test comparisons, metric selectors, confusion matrices and evaluation export | [Benchmark results and confusion matrix](docs/screenshots/model-performance.png) |
+| Data Explorer | Uploaded or built-in data quality, summary statistics and sensor trends | [Data quality and sensor trends](docs/screenshots/data-explorer.png) |
 
 ### Input modes
 
