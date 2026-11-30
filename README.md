@@ -6,7 +6,11 @@
 
 An end-to-end engineering research project for monitoring turbofan engines using multivariate sensor time series. The project investigates whether autoencoder representations can identify abnormal behavior and distinguish degradation states more effectively than conventional machine learning baselines. It covers data understanding, exploratory analysis, preprocessing, training, validation, independent testing, explainability, artifact persistence and an interactive Streamlit dashboard.
 
-**Scope:** NASA C-MAPSS FD001; offline benchmark research and local inference deployment. The current application uses frozen models, not online learning or automatic retraining. It is not a certified aviation maintenance system.
+**[Open the live dashboard on Streamlit Community Cloud][live-dashboard]** to explore engine alerts, health-state clusters and sensor-level explanations.
+
+[live-dashboard]: https://turbofan-intelligence-wts2z4foqxxbjzekfweggf.streamlit.app/
+
+**Scope:** NASA C-MAPSS FD001; offline benchmark research with hosted and local inference. The current application uses frozen models, not online learning or automatic retraining. It is not a certified aviation maintenance system.
 
 ### Highlights
 
@@ -474,9 +478,9 @@ python -m streamlit run app.py --server.port 8502
 
 Select the built-in NASA test source first. The expected overview is 93/100 eligible engines and 8,255 complete windows. Seven short engines are correctly excluded. Try switching models, selecting a window, comparing clustering configurations and exporting a report. The Streamlit theme is defined in `.streamlit/config.toml`.
 
-### 13.4 Deployment beyond localhost (optional)
+### 13.4 Hosted dashboard
 
-The project is designed for local deployment and has not been demonstrated as a public production service. To deploy on a Streamlit-compatible host, upload the repository including required local artifacts and FD001 data (subject to dataset redistribution terms), select `app.py` as the entry point, configure a compatible Python environment, install requirements, and rerun smoke tests. Check storage, CPU/memory limits and file-upload policy. Do not expose a research prototype as a validated aircraft-maintenance system. No public deployment URL is claimed.
+The [hosted dashboard][live-dashboard] runs on Streamlit Community Cloud with [`app.py`](app.py) as its entry point. Select **NASA test FD001** in the sidebar to explore the independent test fleet without installing the project.
 
 ## 14. Reproducibility and verification
 
@@ -559,4 +563,4 @@ The NASA C-MAPSS data in [`CMAPSSData/`](CMAPSSData/) are not covered by this li
 
 ---
 
-**Project status:** research pipeline completed through independent evaluation, explainability and local dashboard deployment; further cross-dataset validation and automated retraining are proposed extensions.
+**Project status:** research pipeline completed through independent evaluation, explainability and dashboard deployment on Streamlit Community Cloud; further cross-dataset validation and automated retraining are proposed extensions.
